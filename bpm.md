@@ -16,6 +16,9 @@ https://www.liveabout.com/top-songs-from-the-90s-3245307
 songs = [
     ("Coolio", "Gangsta's Paradise", 160),
 ]
+
+using MTV
+sorted_by_bpm = MTV.sort_by_bpm(songs)
 ```
 
 https://jmperezperez.com/beats-audio-api/
