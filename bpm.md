@@ -14,7 +14,7 @@ https://www.liveabout.com/top-songs-from-the-90s-3245307
 
 ```julia
 songs = [
-    ("Coolio", "Gangsta's Paradise", 0),
+    ("Coolio", "Gangsta's Paradise", 160),
 ]
 ```
 
