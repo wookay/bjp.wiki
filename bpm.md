@@ -12,6 +12,12 @@ https://www.liveabout.com/top-songs-from-the-90s-3245307
  Puff Daddy - I'll Be Missing You
 ```
 
+```julia
+songs = [
+    ("Coolio", "Gangsta's Paradise", 0),
+]
+```
+
 https://jmperezperez.com/beats-audio-api/
 
 안뜨는 노래
